@@ -2,30 +2,27 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>МонПроект · ОДО «МонПроект»</title>
-<meta name="description" content="МонПроект: контроль и управление строительством в Беларуси. Проектирование, технический надзор, управление строительством.">
+<meta name="description" content="Сайт ОДО «МонПроект»: контроль и управление строительством, услуги, аттестаты и контакты.">
 <meta name="theme-color" content="#D42127">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_BY">
 <meta property="og:site_name" content="ОДО «МонПроект»">
-<meta property="og:title" content="МонПроект · ОДО «МонПроект»">
-<meta property="og:description" content="МонПроект: контроль и управление строительством в Беларуси. Проектирование, технический надзор, управление строительством.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill-rule='evenodd' fill='%23D42127' d='M0 0h100v100H0z M28.5 28.5v43h43v-43z'/%3E%3C/svg%3E">
+<meta property="og:title" content="ОДО «МонПроект»">
+<meta property="og:description" content="Сайт ОДО «МонПроект»: контроль и управление строительством, услуги, аттестаты и контакты.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Cpath%20fill-rule='evenodd'%20fill='%23D42127'%20d='M0%200h100v100H0z%20M28.5%2028.5v43h43v-43z'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
 <!-- ═══════ БЛОК: ШАПКА САЙТА И МЕНЮ ═══════ -->
-<header>
-<div class="topbar">
-<div class="wrap"><a class="brand" href="index.html" aria-label="ОДО «МонПроект», на главную"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path fill-rule="evenodd" fill="#D42127" d="M0 0h100v100H0z M28.5 28.5v43h43v-43z"/></svg><span class="brand-text"><b>ОДО «МонПроект»</b><small>контроль и управление строительством</small></span></a>
-<div class="hcontacts">
-<div class="hc"><span class="l">Наши телефоны:</span><a href="tel:+375173941251">+375 17 394-12-51</a></div></div><button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="navbar" aria-label="Открыть меню">≡</button></div></div>
+<header class="site-head">
+<div class="wrap bar">
+<a class="brand" href="index.html" aria-label="ОДО «МонПроект», на главную"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path fill-rule="evenodd" fill="#D42127" d="M0 0h100v100H0z M28.5 28.5v43h43v-43z"/></svg><span class="brand-text"><b>ОДО «МонПроект»</b><small>контроль и управление строительством</small></span></a>
 <div class="navbar" id="navbar">
-<div class="wrap">
 <nav aria-label="Основное меню">
 <ul class="menu">
 <li class="active"><a href="index.html" aria-current="page">Главная</a></li>
@@ -41,38 +38,40 @@
 <li><a href="about.html">О компании</a></li>
 <li><a href="licenses.html">Аттестаты и документы</a></li></ul></li>
 <li><a href="objects.html">Объекты</a></li>
-<li><a href="contacts.html">Контакты</a></li></ul></nav>
-<div class="nav-cta"><a class="btn green" href="tel:+375173941251">Позвонить</a></div></div></div></header>
+<li><a href="contacts.html">Контакты</a></li></ul></nav></div>
+<div class="hcall"><a class="hnum" href="tel:+375173941251">+375 17 394-12-51</a><button class="btn hwrite" type="button" data-open-form>Написать</button><a class="btn green" href="tel:+375173941251">Позвонить</a></div>
+<button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="navbar" aria-label="Открыть меню">≡</button>
+</div></header>
 <main id="main" tabindex="-1">
 <!-- ═══════ БЛОК: СЛАЙДЕР НА ГЛАВНОЙ (5 слайдов) ═══════ -->
 
 <section class="slider" aria-roledescription="карусель" aria-label="Преимущества компании">
 <div class="slides" tabindex="0" aria-label="Слайды. Листайте пальцем, мышью или стрелками клавиатуры">
-<div class="slide c-red on" style="--img:url(img/slide-1.jpg)" role="group" aria-roledescription="слайд" aria-label="Слайд 1 из 5"><svg class="deco" viewBox="0 0 600 400" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><path pathLength="1" d="M30 400V190h150v210M180 400V80h130v310M310 400V230h120v170M430 400V140h120v260M50 210h16v16h-16zM86 210h16v16h-16zM122 210h16v16h-16zM50 240h16v16h-16zM86 240h16v16h-16zM122 240h16v16h-16zM50 270h16v16h-16zM86 270h16v16h-16zM122 270h16v16h-16zM50 300h16v16h-16zM86 300h16v16h-16zM122 300h16v16h-16zM50 330h16v16h-16zM86 330h16v16h-16zM122 330h16v16h-16zM200 100h16v16h-16zM236 100h16v16h-16zM272 100h16v16h-16zM200 130h16v16h-16zM236 130h16v16h-16zM272 130h16v16h-16zM200 160h16v16h-16zM236 160h16v16h-16zM272 160h16v16h-16zM200 190h16v16h-16zM236 190h16v16h-16zM272 190h16v16h-16zM200 220h16v16h-16zM236 220h16v16h-16zM272 220h16v16h-16zM200 250h16v16h-16zM236 250h16v16h-16zM272 250h16v16h-16zM200 280h16v16h-16zM236 280h16v16h-16zM272 280h16v16h-16zM200 310h16v16h-16zM236 310h16v16h-16zM272 310h16v16h-16zM330 250h16v16h-16zM366 250h16v16h-16zM402 250h16v16h-16zM330 280h16v16h-16zM366 280h16v16h-16zM402 280h16v16h-16zM330 310h16v16h-16zM366 310h16v16h-16zM402 310h16v16h-16zM330 340h16v16h-16zM366 340h16v16h-16zM402 340h16v16h-16zM450 160h16v16h-16zM486 160h16v16h-16zM522 160h16v16h-16zM450 190h16v16h-16zM486 190h16v16h-16zM522 190h16v16h-16zM450 220h16v16h-16zM486 220h16v16h-16zM522 220h16v16h-16zM450 250h16v16h-16zM486 250h16v16h-16zM522 250h16v16h-16zM450 280h16v16h-16zM486 280h16v16h-16zM522 280h16v16h-16zM450 310h16v16h-16zM486 310h16v16h-16zM522 310h16v16h-16z"/></svg>
+<div class="slide c-red on" style="--img:url(../img/slide-1.jpg)" role="group" aria-roledescription="слайд" aria-label="Слайд 1 из 5"><svg class="deco" viewBox="0 0 600 400" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><path pathLength="1" d="M30 400V190h150v210M180 400V80h130v310M310 400V230h120v170M430 400V140h120v260M50 210h16v16h-16zM86 210h16v16h-16zM122 210h16v16h-16zM50 240h16v16h-16zM86 240h16v16h-16zM122 240h16v16h-16zM50 270h16v16h-16zM86 270h16v16h-16zM122 270h16v16h-16zM50 300h16v16h-16zM86 300h16v16h-16zM122 300h16v16h-16zM50 330h16v16h-16zM86 330h16v16h-16zM122 330h16v16h-16zM200 100h16v16h-16zM236 100h16v16h-16zM272 100h16v16h-16zM200 130h16v16h-16zM236 130h16v16h-16zM272 130h16v16h-16zM200 160h16v16h-16zM236 160h16v16h-16zM272 160h16v16h-16zM200 190h16v16h-16zM236 190h16v16h-16zM272 190h16v16h-16zM200 220h16v16h-16zM236 220h16v16h-16zM272 220h16v16h-16zM200 250h16v16h-16zM236 250h16v16h-16zM272 250h16v16h-16zM200 280h16v16h-16zM236 280h16v16h-16zM272 280h16v16h-16zM200 310h16v16h-16zM236 310h16v16h-16zM272 310h16v16h-16zM330 250h16v16h-16zM366 250h16v16h-16zM402 250h16v16h-16zM330 280h16v16h-16zM366 280h16v16h-16zM402 280h16v16h-16zM330 310h16v16h-16zM366 310h16v16h-16zM402 310h16v16h-16zM330 340h16v16h-16zM366 340h16v16h-16zM402 340h16v16h-16zM450 160h16v16h-16zM486 160h16v16h-16zM522 160h16v16h-16zM450 190h16v16h-16zM486 190h16v16h-16zM522 190h16v16h-16zM450 220h16v16h-16zM486 220h16v16h-16zM522 220h16v16h-16zM450 250h16v16h-16zM486 250h16v16h-16zM522 250h16v16h-16zM450 280h16v16h-16zM486 280h16v16h-16zM522 280h16v16h-16zM450 310h16v16h-16zM486 310h16v16h-16zM522 310h16v16h-16z"/></svg>
 <div class="wrap">
 <div class="txt"><span class="eyebrow">МонПроект</span>
 <h2>Независимый контроль</h2>
 <p>Мы работаем на стороне заказчика и проверяем, чтобы объект строился по проекту, нормам и договору.</p>
 <div class="btn-row"><a class="btn white" href="services.html" draggable="false">Наши услуги</a></div></div></div></div>
-<div class="slide c-green" style="--img:url(img/slide-2.jpg)" role="group" aria-roledescription="слайд" aria-label="Слайд 2 из 5"><svg class="deco" viewBox="0 0 600 400" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3"><path pathLength="1" d="M380 400V70M410 400V70M380 120l30-25M380 170l30-25M380 220l30-25M380 270l30-25M380 320l30-25M380 370l30-25M360 70h-300M470 70h-110M395 30l-35 40M395 30l35 40M395 30V70M120 70v90M110 160h20v24h-20zM60 70v22M40 400h520M60 400V300h120v100M110 300V240h60v60"/></svg>
+<div class="slide c-green" style="--img:url(../img/slide-2.jpg)" role="group" aria-roledescription="слайд" aria-label="Слайд 2 из 5"><svg class="deco" viewBox="0 0 600 400" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3"><path pathLength="1" d="M380 400V70M410 400V70M380 120l30-25M380 170l30-25M380 220l30-25M380 270l30-25M380 320l30-25M380 370l30-25M360 70h-300M470 70h-110M395 30l-35 40M395 30l35 40M395 30V70M120 70v90M110 160h20v24h-20zM60 70v22M40 400h520M60 400V300h120v100M110 300V240h60v60"/></svg>
 <div class="wrap">
 <div class="txt"><span class="eyebrow">МонПроект</span>
 <h2>Опыт с 2007 года</h2>
 <p>ОДО «МонПроект» зарегистрировано в Минске в 2007 году. Проектируем, контролируем и управляем строительством.</p>
 <div class="btn-row"><a class="btn white" href="about.html" draggable="false">О компании</a></div></div></div></div>
-<div class="slide c-deep" style="--img:url(img/slide-3.jpg)" role="group" aria-roledescription="слайд" aria-label="Слайд 3 из 5"><svg class="deco" viewBox="0 0 600 400" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><path pathLength="1" d="M60 40h480v320H60zM60 150h200M260 40v220M260 260h280M400 260v100M150 150V40M60 270h110M170 270v90M330 150h120v60H330z"/><path pathLength="1" d="M60 360h30M60 300a30 30 0 0 1 30 -30"/><circle cx="470" cy="110" r="30"/><path d="M440 110h60M470 80v60"/></svg>
+<div class="slide c-deep" style="--img:url(../img/slide-3.jpg)" role="group" aria-roledescription="слайд" aria-label="Слайд 3 из 5"><svg class="deco" viewBox="0 0 600 400" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><path pathLength="1" d="M60 40h480v320H60zM60 150h200M260 40v220M260 260h280M400 260v100M150 150V40M60 270h110M170 270v90M330 150h120v60H330z"/><path pathLength="1" d="M60 360h30M60 300a30 30 0 0 1 30 -30"/><circle cx="470" cy="110" r="30"/><path d="M440 110h60M470 80v60"/></svg>
 <div class="wrap">
 <div class="txt"><span class="eyebrow">МонПроект</span>
 <h2>Проект и стройка вместе</h2>
 <p>Проектировщик знает, как проект будет строиться, а надзор знает, почему проект устроен именно так.</p>
 <div class="btn-row"><a class="btn white" href="design.html" draggable="false">О проектировании</a></div></div></div></div>
-<div class="slide c-green" style="--img:url(img/slide-4.jpg)" role="group" aria-roledescription="слайд" aria-label="Слайд 4 из 5"><svg class="deco" viewBox="0 0 600 400" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><path pathLength="1" d="M30 400V190h150v210M180 400V80h130v310M310 400V230h120v170M430 400V140h120v260M50 210h16v16h-16zM86 210h16v16h-16zM122 210h16v16h-16zM50 240h16v16h-16zM86 240h16v16h-16zM122 240h16v16h-16zM50 270h16v16h-16zM86 270h16v16h-16zM122 270h16v16h-16zM50 300h16v16h-16zM86 300h16v16h-16zM122 300h16v16h-16zM50 330h16v16h-16zM86 330h16v16h-16zM122 330h16v16h-16zM200 100h16v16h-16zM236 100h16v16h-16zM272 100h16v16h-16zM200 130h16v16h-16zM236 130h16v16h-16zM272 130h16v16h-16zM200 160h16v16h-16zM236 160h16v16h-16zM272 160h16v16h-16zM200 190h16v16h-16zM236 190h16v16h-16zM272 190h16v16h-16zM200 220h16v16h-16zM236 220h16v16h-16zM272 220h16v16h-16zM200 250h16v16h-16zM236 250h16v16h-16zM272 250h16v16h-16zM200 280h16v16h-16zM236 280h16v16h-16zM272 280h16v16h-16zM200 310h16v16h-16zM236 310h16v16h-16zM272 310h16v16h-16zM330 250h16v16h-16zM366 250h16v16h-16zM402 250h16v16h-16zM330 280h16v16h-16zM366 280h16v16h-16zM402 280h16v16h-16zM330 310h16v16h-16zM366 310h16v16h-16zM402 310h16v16h-16zM330 340h16v16h-16zM366 340h16v16h-16zM402 340h16v16h-16zM450 160h16v16h-16zM486 160h16v16h-16zM522 160h16v16h-16zM450 190h16v16h-16zM486 190h16v16h-16zM522 190h16v16h-16zM450 220h16v16h-16zM486 220h16v16h-16zM522 220h16v16h-16zM450 250h16v16h-16zM486 250h16v16h-16zM522 250h16v16h-16zM450 280h16v16h-16zM486 280h16v16h-16zM522 280h16v16h-16zM450 310h16v16h-16zM486 310h16v16h-16zM522 310h16v16h-16z"/></svg>
+<div class="slide c-green" style="--img:url(../img/slide-4.jpg)" role="group" aria-roledescription="слайд" aria-label="Слайд 4 из 5"><svg class="deco" viewBox="0 0 600 400" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><path pathLength="1" d="M30 400V190h150v210M180 400V80h130v310M310 400V230h120v170M430 400V140h120v260M50 210h16v16h-16zM86 210h16v16h-16zM122 210h16v16h-16zM50 240h16v16h-16zM86 240h16v16h-16zM122 240h16v16h-16zM50 270h16v16h-16zM86 270h16v16h-16zM122 270h16v16h-16zM50 300h16v16h-16zM86 300h16v16h-16zM122 300h16v16h-16zM50 330h16v16h-16zM86 330h16v16h-16zM122 330h16v16h-16zM200 100h16v16h-16zM236 100h16v16h-16zM272 100h16v16h-16zM200 130h16v16h-16zM236 130h16v16h-16zM272 130h16v16h-16zM200 160h16v16h-16zM236 160h16v16h-16zM272 160h16v16h-16zM200 190h16v16h-16zM236 190h16v16h-16zM272 190h16v16h-16zM200 220h16v16h-16zM236 220h16v16h-16zM272 220h16v16h-16zM200 250h16v16h-16zM236 250h16v16h-16zM272 250h16v16h-16zM200 280h16v16h-16zM236 280h16v16h-16zM272 280h16v16h-16zM200 310h16v16h-16zM236 310h16v16h-16zM272 310h16v16h-16zM330 250h16v16h-16zM366 250h16v16h-16zM402 250h16v16h-16zM330 280h16v16h-16zM366 280h16v16h-16zM402 280h16v16h-16zM330 310h16v16h-16zM366 310h16v16h-16zM402 310h16v16h-16zM330 340h16v16h-16zM366 340h16v16h-16zM402 340h16v16h-16zM450 160h16v16h-16zM486 160h16v16h-16zM522 160h16v16h-16zM450 190h16v16h-16zM486 190h16v16h-16zM522 190h16v16h-16zM450 220h16v16h-16zM486 220h16v16h-16zM522 220h16v16h-16zM450 250h16v16h-16zM486 250h16v16h-16zM522 250h16v16h-16zM450 280h16v16h-16zM486 280h16v16h-16zM522 280h16v16h-16zM450 310h16v16h-16zM486 310h16v16h-16zM522 310h16v16h-16z"/></svg>
 <div class="wrap">
 <div class="txt"><span class="eyebrow">МонПроект</span>
 <h2>Прозрачная отчётность</h2>
 <p>Сообщаем о ходе работ, замечаниях и отклонениях от проекта и графика, чтобы вы всегда знали, что происходит на объекте.</p>
 <div class="btn-row"><a class="btn white" href="supervision.html" draggable="false">О техническом надзоре</a></div></div></div></div>
-<div class="slide c-red" style="--img:url(img/slide-5.jpg)" role="group" aria-roledescription="слайд" aria-label="Слайд 5 из 5"><svg class="deco" viewBox="0 0 600 400" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3"><path pathLength="1" d="M380 400V70M410 400V70M380 120l30-25M380 170l30-25M380 220l30-25M380 270l30-25M380 320l30-25M380 370l30-25M360 70h-300M470 70h-110M395 30l-35 40M395 30l35 40M395 30V70M120 70v90M110 160h20v24h-20zM60 70v22M40 400h520M60 400V300h120v100M110 300V240h60v60"/></svg>
+<div class="slide c-red" style="--img:url(../img/slide-5.jpg)" role="group" aria-roledescription="слайд" aria-label="Слайд 5 из 5"><svg class="deco" viewBox="0 0 600 400" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3"><path pathLength="1" d="M380 400V70M410 400V70M380 120l30-25M380 170l30-25M380 220l30-25M380 270l30-25M380 320l30-25M380 370l30-25M360 70h-300M470 70h-110M395 30l-35 40M395 30l35 40M395 30V70M120 70v90M110 160h20v24h-20zM60 70v22M40 400h520M60 400V300h120v100M110 300V240h60v60"/></svg>
 <div class="wrap">
 <div class="txt"><span class="eyebrow">МонПроект</span>
 <h2>Для бизнеса и частных заказчиков</h2>
@@ -85,6 +84,17 @@
 <section class="section soft">
 <div class="wrap">
 <h2 class="sec-title">Наши услуги</h2>
+<!--
+  КАК ДОБАВИТЬ НОВУЮ УСЛУГУ
+  1. Скопируйте любую страницу услуги (например, engineering.html), назовите файл латиницей (new-service.html)
+     и поменяйте в ней <title>, заголовок <h1> и тексты.
+  2. Здесь (на этой странице) скопируйте один блок <a class="card" href="..."> ... </a> целиком,
+     вставьте после последнего такого блока и поменяйте href, <h3> и <p>.
+  3. Сделайте то же самое в services.html (или в index.html, если вы сейчас в services.html).
+  4. Добавьте услугу в меню и в подвал: в редакторе нажмите Ctrl+Shift+F, найдите engineering.html
+     и в каждом списке рядом добавьте строку <li><a href="new-service.html">Название</a></li>.
+  Карточки сами встают в сетку, ничего двигать не нужно.
+-->
 <div class="cards"><a class="card" href="design.html">
 <h3>Проектирование</h3>
 <p>Готовим проектные решения для строительства и реконструкции: от архитектурной концепции до рабочей документации.</p><span class="more">Подробнее</span></a><a class="card" href="supervision.html">
@@ -109,8 +119,8 @@
 
 <div class="facts-box">
 <div class="f"><b>2007</b><span>год регистрации компании</span></div>
-<div class="f"><b>19 лет</b><span>на рынке услуг</span></div>
-<div class="f"><b>Беларусь</b><span>работаем по всей стране</span></div><a class="btn" href="tel:+375173941251">Позвонить</a></div></div></section>
+<div class="f"><b data-years-full>19 лет</b><span>на рынке услуг</span></div>
+<div class="f"><b>Беларусь</b><span>работаем по всей стране</span></div></div></div></section>
 
 <!-- ═══════ БЛОК: ДЛЯ КОГО НАШИ УСЛУГИ ═══════ -->
 <section class="section soft"><div class="wrap"><h2 class="sec-title">Кому мы помогаем</h2>
@@ -170,9 +180,9 @@
 <details class="faq-i"><summary>Какие документы нужны, чтобы начать?</summary><p>Обычно достаточно проекта, договоров с подрядчиками, сметы и разрешительных документов. Если чего-то нет, скажите по телефону, подскажем, что можно подготовить.</p></details>
 <details class="faq-i"><summary>Работаете ли вы за пределами Минска?</summary><p>Да, мы работаем по всей Беларуси.</p></details>
 <details class="faq-i"><summary>Как убедиться, что у вас есть право оказывать эти услуги?</summary><p>Наши аттестаты соответствия указаны на странице «Аттестаты и документы». Их можно проверить в реестре РУП «Белстройцентр» на сайте att.bsc.by.</p></details>
-<details class="faq-i"><summary>С чего начать?</summary><p>Позвоните нам и коротко опишите объект и задачу. Дальше мы изучим документы, назовём состав услуг, стоимость и сроки.</p></details>
+<details class="faq-i"><summary>С чего начать?</summary><p>Свяжитесь с нами и коротко опишите объект и задачу. Дальше мы изучим документы, назовём состав услуг, стоимость и сроки.</p></details>
 </div></div></section>
-<!-- ═══════ БЛОК: КРАСНАЯ ПОЛОСА «ПОЗВОНИТЕ НАМ» ═══════ -->
+<!-- ═══════ БЛОК: КРАСНАЯ ПОЛОСА «СВЯЖИТЕСЬ С НАМИ» ═══════ -->
 
 <section class="cta">
 <div class="wrap">
@@ -180,8 +190,8 @@
 
 <div>
 <h2>Расскажите об объекте</h2>
-<p>Позвоните нам. Подскажем, какие услуги нужны именно вам.</p></div>
-<div><a class="tel" href="tel:+375173941251">+375 17 394-12-51</a></div></div></section></main>
+<p>Свяжитесь с нами. Подскажем, какие услуги нужны именно вам.</p></div>
+<div><a class="btn white" href="contacts.html">Контакты</a></div></div></section></main>
 <!-- ═══════ БЛОК: ПОДВАЛ САЙТА ═══════ -->
 <footer class="foot">
 <div class="wrap">
@@ -210,18 +220,24 @@
 <li><a href="tel:+375173941251">+375 17 394-12-51</a></li>
 <li>Юридический адрес: 220020, г. Минск, ул. Тимирязева, 121, корп. 3, оф. 204</li>
 <li>Почтовый адрес: 220037, г. Минск, ул. Передовая, 97, 2-й этаж</li></ul></div></div>
-<div class="foot-bottom"><span>© 2026 ОДО «МонПроект» · УНП 190807177</span><span>Минск, Беларусь</span></div></div></footer>
+<div class="foot-bottom"><span>© 2026 ОДО «МонПроект» · УНП 190807177 · <a href="privacy.html">Политика конфиденциальности</a></span><span>Минск, Беларусь</span></div></div></footer>
 <!-- ═══════ БЛОК: НИЖНЯЯ КНОПКА «ПОЗВОНИТЬ» НА ТЕЛЕФОНЕ ═══════ -->
 
-<div class="callbar"><a href="tel:+375173941251">Позвонить</a></div>
 <!-- ═══════ БЛОК: ОКНО С НОМЕРОМ ТЕЛЕФОНА ═══════ -->
 
-<dialog class="modal" id="call-dialog" aria-labelledby="cl-t">
+<dialog class="modal" id="form-dialog" aria-labelledby="fd-t">
 <div class="modal-in"><button class="modal-x" type="button" data-close aria-label="Закрыть">×</button>
-<h2 id="cl-t" style="font-size:1.4rem">Позвоните нам</h2>
-<p class="call-num">+375 17 394-12-51</p>
-<div class="btn-row"><a class="btn green" href="tel:+375173941251">Позвонить</a><button class="btn line" type="button" id="call-copy">Скопировать номер</button></div>
-<p class="note" id="call-msg" role="status"></p></div></dialog>
+<h2 id="fd-t" style="font-size:1.4rem">Напишите нам</h2>
+<p class="muted">Опишите объект и задачу, мы свяжемся с вами.</p>
+<form class="form" data-feedback>
+<div class="field"><label for="fn-m">Ваше имя</label><input id="fn-m" name="fname" type="text" maxlength="80" autocomplete="name" required></div>
+<div class="field"><label for="fc-m">Телефон или e-mail</label><input id="fc-m" name="fcontact" type="text" maxlength="120" autocomplete="off" required></div>
+<div class="field"><label for="fm-m">Сообщение</label><textarea id="fm-m" name="fmsg" maxlength="1500" rows="4" placeholder="Коротко опишите объект и задачу" required></textarea></div>
+<div class="field"><label for="ff-m">Вложение (необязательно)</label><input id="ff-m" name="ffile" type="file" accept=".pdf,.jpg,.jpeg,.png,.doc,.docx,.xls,.xlsx"><span class="note">До 5 МБ: PDF, JPG, PNG, Word, Excel.</span></div>
+<div class="hp" aria-hidden="true"><label>Не заполняйте это поле<input name="fwebsite" type="text" tabindex="-1" autocomplete="off"></label></div>
+<label class="consent"><input type="checkbox" name="fagree" required><span>Я согласен(на) на обработку моих персональных данных на условиях <a href="privacy.html">Политики конфиденциальности</a>.</span></label>
+<div class="btn-row"><button class="btn green" type="submit">Отправить</button></div>
+<p class="note fstatus" role="status"></p></form></div></dialog>
 <script src="assets/app.js" defer></script>
 </body>
 </html>

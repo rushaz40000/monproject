@@ -2,30 +2,27 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>МонПроект · Проектирование</title>
-<meta name="description" content="Проектирование для строительства и реконструкции: от архитектурной концепции до рабочей документации.">
+<meta name="description" content="Готовим проектные решения для строительства и реконструкции: от архитектурной концепции до рабочей документации.">
 <meta name="theme-color" content="#D42127">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_BY">
 <meta property="og:site_name" content="ОДО «МонПроект»">
-<meta property="og:title" content="МонПроект · Проектирование">
-<meta property="og:description" content="Проектирование для строительства и реконструкции: от архитектурной концепции до рабочей документации.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill-rule='evenodd' fill='%23D42127' d='M0 0h100v100H0z M28.5 28.5v43h43v-43z'/%3E%3C/svg%3E">
+<meta property="og:title" content="Проектирование">
+<meta property="og:description" content="Готовим проектные решения для строительства и реконструкции: от архитектурной концепции до рабочей документации.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Cpath%20fill-rule='evenodd'%20fill='%23D42127'%20d='M0%200h100v100H0z%20M28.5%2028.5v43h43v-43z'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
 <!-- ═══════ БЛОК: ШАПКА САЙТА И МЕНЮ ═══════ -->
-<header>
-<div class="topbar">
-<div class="wrap"><a class="brand" href="index.html" aria-label="ОДО «МонПроект», на главную"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path fill-rule="evenodd" fill="#D42127" d="M0 0h100v100H0z M28.5 28.5v43h43v-43z"/></svg><span class="brand-text"><b>ОДО «МонПроект»</b><small>контроль и управление строительством</small></span></a>
-<div class="hcontacts">
-<div class="hc"><span class="l">Наши телефоны:</span><a href="tel:+375173941251">+375 17 394-12-51</a></div></div><button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="navbar" aria-label="Открыть меню">≡</button></div></div>
+<header class="site-head">
+<div class="wrap bar">
+<a class="brand" href="index.html" aria-label="ОДО «МонПроект», на главную"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path fill-rule="evenodd" fill="#D42127" d="M0 0h100v100H0z M28.5 28.5v43h43v-43z"/></svg><span class="brand-text"><b>ОДО «МонПроект»</b><small>контроль и управление строительством</small></span></a>
 <div class="navbar" id="navbar">
-<div class="wrap">
 <nav aria-label="Основное меню">
 <ul class="menu">
 <li><a href="index.html">Главная</a></li>
@@ -41,8 +38,10 @@
 <li><a href="about.html">О компании</a></li>
 <li><a href="licenses.html">Аттестаты и документы</a></li></ul></li>
 <li><a href="objects.html">Объекты</a></li>
-<li><a href="contacts.html">Контакты</a></li></ul></nav>
-<div class="nav-cta"><a class="btn green" href="tel:+375173941251">Позвонить</a></div></div></div></header>
+<li><a href="contacts.html">Контакты</a></li></ul></nav></div>
+<div class="hcall"><a class="hnum" href="tel:+375173941251">+375 17 394-12-51</a><button class="btn hwrite" type="button" data-open-form>Написать</button><a class="btn green" href="tel:+375173941251">Позвонить</a></div>
+<button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="navbar" aria-label="Открыть меню">≡</button>
+</div></header>
 <main id="main" tabindex="-1">
 <!-- ═══════ БЛОК: ЗАГОЛОВОК СТРАНИЦЫ ═══════ -->
 
@@ -129,9 +128,9 @@
 <p>Срок зависит от размера и сложности объекта. Называем его после изучения задания.</p></details></div></div>
 <div class="form-box">
 <h3>Узнать стоимость услуги</h3>
-<p class="muted" style="margin:8px 0 16px">Стоимость услуги «Проектирование» рассчитывается индивидуально по трудозатратам под каждый объект. Позвоните нам, и мы уточним детали.</p>
-<div class="btn-row"><a class="btn green" href="tel:+375173941251">Позвонить</a></div></div></div></div></div>
-<!-- ═══════ БЛОК: КРАСНАЯ ПОЛОСА «ПОЗВОНИТЕ НАМ» ═══════ -->
+<p class="muted" style="margin:8px 0 16px">Стоимость услуги «Проектирование» рассчитывается индивидуально по трудозатратам под каждый объект. Свяжитесь с нами, и мы уточним детали.</p>
+<div class="btn-row"><a class="btn green" href="contacts.html">Контакты</a></div></div></div></div></div>
+<!-- ═══════ БЛОК: КРАСНАЯ ПОЛОСА «СВЯЖИТЕСЬ С НАМИ» ═══════ -->
 
 <section class="cta">
 <div class="wrap">
@@ -140,7 +139,7 @@
 <div>
 <h2>Нужна услуга «Проектирование»?</h2>
 <p>Расскажите об объекте. Подскажем состав работ и назовём стоимость.</p></div>
-<div><a class="tel" href="tel:+375173941251">+375 17 394-12-51</a></div></div></section></main>
+<div><a class="btn white" href="contacts.html">Контакты</a></div></div></section></main>
 <!-- ═══════ БЛОК: ПОДВАЛ САЙТА ═══════ -->
 <footer class="foot">
 <div class="wrap">
@@ -169,18 +168,24 @@
 <li><a href="tel:+375173941251">+375 17 394-12-51</a></li>
 <li>Юридический адрес: 220020, г. Минск, ул. Тимирязева, 121, корп. 3, оф. 204</li>
 <li>Почтовый адрес: 220037, г. Минск, ул. Передовая, 97, 2-й этаж</li></ul></div></div>
-<div class="foot-bottom"><span>© 2026 ОДО «МонПроект» · УНП 190807177</span><span>Минск, Беларусь</span></div></div></footer>
+<div class="foot-bottom"><span>© 2026 ОДО «МонПроект» · УНП 190807177 · <a href="privacy.html">Политика конфиденциальности</a></span><span>Минск, Беларусь</span></div></div></footer>
 <!-- ═══════ БЛОК: НИЖНЯЯ КНОПКА «ПОЗВОНИТЬ» НА ТЕЛЕФОНЕ ═══════ -->
 
-<div class="callbar"><a href="tel:+375173941251">Позвонить</a></div>
 <!-- ═══════ БЛОК: ОКНО С НОМЕРОМ ТЕЛЕФОНА ═══════ -->
 
-<dialog class="modal" id="call-dialog" aria-labelledby="cl-t">
+<dialog class="modal" id="form-dialog" aria-labelledby="fd-t">
 <div class="modal-in"><button class="modal-x" type="button" data-close aria-label="Закрыть">×</button>
-<h2 id="cl-t" style="font-size:1.4rem">Позвоните нам</h2>
-<p class="call-num">+375 17 394-12-51</p>
-<div class="btn-row"><a class="btn green" href="tel:+375173941251">Позвонить</a><button class="btn line" type="button" id="call-copy">Скопировать номер</button></div>
-<p class="note" id="call-msg" role="status"></p></div></dialog>
+<h2 id="fd-t" style="font-size:1.4rem">Напишите нам</h2>
+<p class="muted">Опишите объект и задачу, мы свяжемся с вами.</p>
+<form class="form" data-feedback>
+<div class="field"><label for="fn-m">Ваше имя</label><input id="fn-m" name="fname" type="text" maxlength="80" autocomplete="name" required></div>
+<div class="field"><label for="fc-m">Телефон или e-mail</label><input id="fc-m" name="fcontact" type="text" maxlength="120" autocomplete="off" required></div>
+<div class="field"><label for="fm-m">Сообщение</label><textarea id="fm-m" name="fmsg" maxlength="1500" rows="4" placeholder="Коротко опишите объект и задачу" required></textarea></div>
+<div class="field"><label for="ff-m">Вложение (необязательно)</label><input id="ff-m" name="ffile" type="file" accept=".pdf,.jpg,.jpeg,.png,.doc,.docx,.xls,.xlsx"><span class="note">До 5 МБ: PDF, JPG, PNG, Word, Excel.</span></div>
+<div class="hp" aria-hidden="true"><label>Не заполняйте это поле<input name="fwebsite" type="text" tabindex="-1" autocomplete="off"></label></div>
+<label class="consent"><input type="checkbox" name="fagree" required><span>Я согласен(на) на обработку моих персональных данных на условиях <a href="privacy.html">Политики конфиденциальности</a>.</span></label>
+<div class="btn-row"><button class="btn green" type="submit">Отправить</button></div>
+<p class="note fstatus" role="status"></p></form></div></dialog>
 <script src="assets/app.js" defer></script>
 </body>
 </html>
