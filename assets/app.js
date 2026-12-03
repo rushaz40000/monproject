@@ -184,6 +184,16 @@
           'Нажмите «Отправить»' + (fl ? ' и приложите файл «' + fl.name + '» к письму вручную' : '') +
           '. Если письмо не открылось, напишите нам на ' + MAIL_TO + '.');
     }
+    var cb = document.createElement('button');
+      cb.type = 'button'; cb.className = 'btn'; cb.textContent = 'Скопировать сообщение';
+      cb.style.marginTop = '10px'; cb.style.display = 'block';
+      cb.addEventListener('click', function () {
+        var txt = 'Кому: ' + MAIL_TO + '\n\n' + body;
+        var done = function () { cb.textContent = 'Скопировано. Вставьте в письмо на ' + MAIL_TO; };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, function () { cb.textContent = 'Не удалось скопировать'; });
+        else { var ta = document.createElement('textarea'); ta.value = txt; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch (_) {} ta.remove(); }
+      });
+      st.appendChild(cb);
 
     f.addEventListener('submit', function (e) {
       e.preventDefault();
